@@ -1,0 +1,2 @@
+export const SERVER_CONFIG = 'SERVER_CONFIG';
+export const THROTTLE_CONFIG = 'THROTTLE_CONFIG';
